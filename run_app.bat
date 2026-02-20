@@ -1,0 +1,6 @@
+@echo off
+echo Starting Air Drawing App...
+
+echo Starting Air Drawing App...
+python main.py
+pause
